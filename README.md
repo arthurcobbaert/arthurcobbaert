@@ -91,10 +91,10 @@ Sort a list of integers using two stacks and a tiny instruction set, in as **few
 </td>
 <td width="50%" valign="top">
 
-### 👾 Pacman
-**Team project · Game**
+### 👾 [Pac-Man](https://github.com/dzm1337/pacman)
+**Python · pygame-ce · Team project**
 
-A recreation of the arcade classic, built as a group: maze, ghosts, pellets and score, from the game loop up.
+A remake of the 1980 arcade classic, built with a teammate. Four ghosts each hunt with their **own behaviour**, power pellets turn the tables, and every maze is **procedurally generated** by a maze package written by another group. 10 levels, lives, a timer, menus and a persistent top-10 highscore board. [Play it on itch.io →](https://dde-paul.itch.io/pacman)
 
 </td>
 </tr>
@@ -102,6 +102,7 @@ A recreation of the arcade classic, built as a group: maze, ghosts, pellets and 
 <td colspan="2" valign="top">
 
 ### 🧱 Foundations
+
 
 - **Libft**: my own C standard library
 - **ft_printf**: a reimplementation of `printf`
