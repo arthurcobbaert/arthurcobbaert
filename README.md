@@ -7,12 +7,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=00BABC&center=true&vCenter=true&width=560&lines=Low-level+C+%E2%86%92+threads%2C+memory%2C+algorithms;Python+%E2%86%92+graphs%2C+LLMs%2C+retrieval;Learning+by+building%2C+one+project+at+a+time" alt="Typing intro" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/arthurcobbaert"><img src="https://img.shields.io/github/followers/arthurcobbaert?label=Followers&style=for-the-badge&color=00babc&labelColor=0d1117" /></a>
-  <img src="https://img.shields.io/badge/42-Belgium-00babc?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Based%20in-Antwerp-00babc?style=for-the-badge&labelColor=0d1117" />
-</p>
-
 ---
 
 ## 👋 About me
