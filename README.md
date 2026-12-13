@@ -58,7 +58,7 @@ A function-calling engine for a small local LLM (0.6B params). It picks the righ
 ### 🔎 [RAG Against the Machine](https://github.com/arthurcobbaert/Rag_Against_the_Machine-42Belgium)
 **Python · Retrieval · BM25**
 
-A retrieval-augmented generation pipeline built from the ground up: document chunking, a hand-written **BM25** ranking engine and a CLI, typed with Pydantic and checked with mypy and flake8.
+A retrieval-augmented generation pipeline built from the ground up: document chunking, a hand-written **BM25** ranking engine, CLI commands , and also used a small local LLM (0.6B params) to generate a grounded and coherent answer from the chunked data. 
 
 </td>
 </tr>
@@ -91,6 +91,19 @@ Sort a list of integers using two stacks and a tiny instruction set, in as **few
 </td>
 <td width="50%" valign="top">
 
+</td>
+<td width="50%" valign="top">
+
+### 👾 Pacman
+**Team project · Game**
+
+A recreation of the arcade classic, built as a group: maze, ghosts, pellets and score, from the game loop up.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+  
 ### 🧱 Foundations
 **C · From scratch**
 
