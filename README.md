@@ -103,9 +103,8 @@ A recreation of the arcade classic, built as a group: maze, ghosts, pellets and 
 </tr>
 <tr>
 <td colspan="2" valign="top">
-  
+
 ### 🧱 Foundations
-**C · From scratch**
 
 - **Libft**: my own C standard library
 - **ft_printf**: a reimplementation of `printf`
