@@ -110,16 +110,6 @@ Sort a list of integers using two stacks and a tiny instruction set, in as **few
 </tr>
 </table>
 
-<details>
-<summary><b>🌐 Before 42: web projects</b></summary>
-<br>
-
-- [**SpotDev**](https://github.com/arthurcobbaert/SpotDev): music app front-end in JavaScript
-- [**Deezer-API**](https://github.com/arthurcobbaert/Deezer-API): exploring the Deezer public API
-- [**Dev-Air-bnb**](https://github.com/arthurcobbaert/Dev-Air-bnb): an Airbnb-style front-end clone
-
-</details>
-
 ---
 
 ## 🛠️ Tech stack
