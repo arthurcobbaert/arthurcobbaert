@@ -91,9 +91,6 @@ Sort a list of integers using two stacks and a tiny instruction set, in as **few
 </td>
 <td width="50%" valign="top">
 
-</td>
-<td width="50%" valign="top">
-
 ### 👾 Pacman
 **Team project · Game**
 
